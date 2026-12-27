@@ -232,13 +232,7 @@ h2{font-size:clamp(24px,3vw,32px);font-weight:800}
     <a class="btn" id="aaTalk" href="mailto:alex@assetalign.net?subject=AssetAlign%20-%20let%27s%20talk">Talk to AssetAlign</a>
   </div>
 </section>
-<script>
-  // Put the ?ref= into the email subject so replies say which organization they came from.
-  (function(){ try{ var who=(new URLSearchParams(location.search).get('ref')||'').trim();
-    if(!who) return; var a=document.getElementById('aaTalk');
-    a.href='mailto:alex@assetalign.net?subject='+encodeURIComponent('AssetAlign - '+who)+'&body='+encodeURIComponent('Hi Alex,\n\nI saw the AssetAlign overview and would like to set up a time to talk.\n\n');
-  }catch(e){} })();
-</script>
+
 <footer class="band">
   <div class="wrap legal">
     <p>AssetAlign is offered by ABTW Corporation, an investment adviser registered with the Commonwealth of Massachusetts. Registration does not imply a certain level of skill or training. AssetAlign helps people compare options and connects them with independent advisors and other providers; the advisor, not AssetAlign, provides the financial plan. Participation is voluntary, and the program is administered by AssetAlign, not the employer.</p>
