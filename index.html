@@ -28,7 +28,7 @@
     fetch('https://ipapi.co/json/').then(function(r){return r.json();}).then(aaSend).catch(function(){aaSend(null);}); });
 </script>
 <meta name="robots" content="noindex">
-<meta name="claude:search" content="A one-page overview of AssetAlign for employers and organizations. It opens with a circular diagram showing how financial companies fund each person's Financial Growth Account, then covers the value to the organization, the four financial decisions people are rewarded for, how rollout works and what the organization sees. Navy and green layout, printable on one letter page.">
+<meta name="claude:search" content="A one-page overview of AssetAlign and its Financial Growth Account, a free program that rewards people for making financial decisions. It opens with a circular diagram showing how financial companies fund each member's account, then covers why it matters, the four decisions that earn rewards and how to get started. Navy and green layout, printable on one letter page.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700;9..40,800&display=swap" rel="stylesheet">
 <style>
@@ -124,15 +124,15 @@ h2{font-size:clamp(24px,3vw,32px);font-weight:800}
       <div>
         <p class="kicker">Introducing the</p>
         <h1>Financial Growth Account</h1>
-        <p class="def">You're used to earning rewards for how you spend. With AssetAlign, your people earn rewards for the <b>financial decisions</b> they make, paid into a <b>Financial Growth Account</b> funded by financial companies, not by you or your employees.</p>
+        <p class="def">You're used to earning rewards for how you spend. With AssetAlign, you earn rewards for the <b>financial decisions</b> you make, paid into your own <b>Financial Growth Account</b>. Financial companies fund it, so it's free to join.</p>
         <ol class="hsteps">
-          <li><span>1</span><div>Financial companies spend <b>billions of dollars</b> every year to win new customers, including the employees who are already making these decisions.</div></li>
-          <li><span>2</span><div>By grouping employees together, <b>AssetAlign</b> creates pricing power. Financial companies reach them and spend significantly less to win each new customer.</div></li>
-          <li><span>3</span><div>We turn those savings into rewards that fund each person's <b>Financial Growth Account</b>, invested automatically so it grows from the start.</div></li>
+          <li><span>1</span><div>Financial companies spend <b>billions of dollars</b> every year to win new customers, including people who are already making these decisions.</div></li>
+          <li><span>2</span><div>By bringing members together, <b>AssetAlign</b> creates pricing power. Financial companies reach them and spend significantly less to win each new customer.</div></li>
+          <li><span>3</span><div>We turn those savings into rewards that fund each member's <b>Financial Growth Account</b>, invested automatically so it grows from the start.</div></li>
         </ol>
       </div>
       <figure class="loop">
-        <svg viewBox="0 0 360 310" role="img" aria-label="A circle of four: employees' financial decisions create value for financial companies, AssetAlign turns the companies' savings on winning new customers into rewards, and those rewards are invested in each employee's Financial Growth Account.">
+        <svg viewBox="0 0 360 310" role="img" aria-label="A circle of four: members' financial decisions create value for financial companies, AssetAlign turns the companies' savings on winning new customers into rewards, and those rewards are invested in each member's Financial Growth Account.">
           <circle cx="180" cy="152" r="105" fill="none" stroke="#e1e6eb" stroke-width="12"/>
           <path d="M180 47 A105 105 0 0 1 285 152 A105 105 0 0 1 180 257 A105 105 0 0 1 75 152 A105 105 0 0 1 180 47" fill="none" stroke="#4f9a1c" stroke-width="2.5" stroke-dasharray="5 6"/>
           <path d="M0 -6 L8 0 L0 6 Z" fill="#4f9a1c" transform="translate(254.2 77.8) rotate(45)"/>
@@ -178,10 +178,10 @@ h2{font-size:clamp(24px,3vw,32px);font-weight:800}
           <g transform="translate(75 152)">
             <circle r="39" fill="#fff" stroke="#002244" stroke-width="2"/>
             <circle cy="-8" r="8" fill="#002244"/><path d="M-14 16 Q-14 3 0 3 Q14 3 14 16 Z" fill="#002244"/><path d="M-2 4 L0 12 L2 4 Z" fill="#69BE28"/>
-            <text y="30" text-anchor="middle" font-size="9.5" font-weight="700" fill="#002244">Employees</text>
+            <text y="30" text-anchor="middle" font-size="9.5" font-weight="700" fill="#002244">Members</text>
           </g>
         </svg>
-        <figcaption>Funded by financial companies. Built for your people's futures.</figcaption>
+        <figcaption>Funded by financial companies. Built for your future.</figcaption>
       </figure>
     </div>
   </div>
@@ -189,18 +189,18 @@ h2{font-size:clamp(24px,3vw,32px);font-weight:800}
 
 <section class="band glance" aria-label="At a glance">
   <div class="wrap ggrid">
-    <div><b>$0</b><span>Cost to the employer</span></div>
-    <div><b>$0</b><span>Cost to employees</span></div>
+    <div><b>$0</b><span>Cost to join</span></div>
+    <div><b>Automatic</b><span>Rewards are invested</span></div>
     <div><b>About 2 minutes</b><span>Per decision</span></div>
-    <div><b>Aggregate only</b><span>What the employer sees</span></div>
+    <div><b>Independent</b><span>Vetted advisors</span></div>
   </div>
 </section>
 
 <section class="band">
   <div class="wrap">
     <div class="intro">
-      <h2>What your organization gets</h2>
-      <p>A real financial wellness benefit for your people, with no budget line and very little HR time.</p>
+      <h2>Why it's different</h2>
+      <p>Most rewards programs pay you for spending. This one pays you for getting your financial life in order.</p>
     </div>
     <div class="vals" id="vals"></div>
   </div>
@@ -210,7 +210,7 @@ h2{font-size:clamp(24px,3vw,32px);font-weight:800}
   <div class="wrap">
     <div class="intro">
       <h2>The decisions we reward</h2>
-      <p>Decisions your employees already make. AssetAlign guides each one in about two minutes, then connects them to a vetted partner.</p>
+      <p>Decisions most people already need to make. AssetAlign guides each one in about two minutes, then connects you to a vetted partner.</p>
     </div>
     <div class="cards" id="cards"></div>
   </div>
@@ -218,7 +218,7 @@ h2{font-size:clamp(24px,3vw,32px);font-weight:800}
 
 <section class="band">
   <div class="wrap">
-    <h2>Making it available takes three steps</h2>
+    <h2>Getting started takes three steps</h2>
     <div class="sgrid" id="steps"></div>
   </div>
 </section>
@@ -226,8 +226,8 @@ h2{font-size:clamp(24px,3vw,32px);font-weight:800}
 <section class="band cta">
   <div class="wrap cgrid">
     <div>
-      <h2>Let's get your team set up.</h2>
-      <p>A 20-minute call is enough to walk through it. alex@assetalign.net · assetalign.net</p>
+      <h2>Let's talk.</h2>
+      <p>A 20-minute call is enough to walk through how it works. alex@assetalign.net · assetalign.net</p>
     </div>
     <a class="btn" id="aaTalk" href="mailto:alex@assetalign.net?subject=AssetAlign%20-%20let%27s%20talk">Talk to AssetAlign</a>
   </div>
@@ -235,7 +235,7 @@ h2{font-size:clamp(24px,3vw,32px);font-weight:800}
 
 <footer class="band">
   <div class="wrap legal">
-    <p>AssetAlign is offered by ABTW Corporation, an investment adviser registered with the Commonwealth of Massachusetts. Registration does not imply a certain level of skill or training. AssetAlign helps people compare options and connects them with independent advisors and other providers; the advisor, not AssetAlign, provides the financial plan. Participation is voluntary, and the program is administered by AssetAlign, not the employer.</p>
+    <p>AssetAlign is offered by ABTW Corporation, an investment adviser registered with the Commonwealth of Massachusetts. Registration does not imply a certain level of skill or training. AssetAlign helps people compare options and connects them with independent advisors and other providers; the advisor, not AssetAlign, provides the financial plan. Participation is voluntary.</p>
     <p>A Financial Growth Account holds program rewards; it is not a tax-advantaged account such as a 529, HSA or IRA. Rewards are earned on qualifying actions and are subject to program terms. Rewards that are invested can lose value. Investing involves risk, including loss of principal.</p>
   </div>
 </footer>
@@ -243,12 +243,12 @@ h2{font-size:clamp(24px,3vw,32px);font-weight:800}
 <script>
 {
   const vals = [
-    {h:'Financial wellness with no budget line', p:'Financial companies fund the program, so there is no cost to the organization or its employees, and no employer contribution.'},
-    {h:'Rewards people actually respond to', p:'Instead of another portal nobody opens, employees earn rewards for decisions they already make, invested so they grow over time.'},
-    {h:'Independent, vetted advisors', p:'Our due diligence team vets independent advisors nationally and matches each person to the right one. Everyone matched gets a free financial plan.'},
-    {h:'Voluntary, and run by AssetAlign', p:'Employees choose whether to take part. AssetAlign administers the program, so there is no new plan for HR to run.'},
-    {h:'Employee privacy protected', p:'You never see an individual\'s activity or finances. You get quarterly aggregate results, such as participation and decisions made.'},
-    {h:'Very little HR time', p:'We provide ready-to-send announcement copy, and one point person on our team handles the relationship, about an hour a month.'}
+    {h:'Free to join', p:'Financial companies fund the program, so members pay nothing to join or to earn rewards.'},
+    {h:'Rewards that grow', p:'Rewards are earned for decisions you already need to make, and they\'re invested automatically so they can grow over time.'},
+    {h:'Independent, vetted advisors', p:'Our due diligence team vets independent advisors nationally and matches you with the right one. Everyone matched gets a free financial plan.'},
+    {h:'Fast, not another chore', p:'Each decision takes about two minutes. We point you to a good first step, then connect you with a vetted partner to finish it.'},
+    {h:'Your choice, always', p:'You decide which decisions to take on and when. You only switch a policy or provider if it\'s the right move for you.'},
+    {h:'Your information stays yours', p:'You choose what to share, and with whom, for each decision you take on.'}
   ];
   document.getElementById('vals').innerHTML = vals.map(v => `<div class="val"><h3>${v.h}</h3><p>${v.p}</p></div>`).join('');
 
@@ -259,18 +259,18 @@ h2{font-size:clamp(24px,3vw,32px);font-weight:800}
     doc: '<path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4"/><path d="M10 12h5M10 16h5"/>'
   };
   const cards = [
-    {i:'car', h:'Checking car and home insurance', p:'The same driver can get very different prices. Employees compare real quotes in minutes and switch only if it saves money.'},
-    {i:'life', h:'Getting the right life insurance', p:'A quick needs check, then term coverage quotes from a partner, so families are protected without overpaying.'},
-    {i:'plan', h:'Getting a financial plan', p:'A match with a vetted independent advisor and a free financial plan, whether or not they keep working with the advisor.'},
-    {i:'doc', h:'Putting a will in place', p:'Most adults don\'t have an estate plan. Employees get a simple path to a will and the documents their family will need.'}
+    {i:'car', h:'Checking car and home insurance', p:'The same driver can get very different prices. Compare real quotes in minutes and switch only if it saves money.'},
+    {i:'life', h:'Getting the right life insurance', p:'A quick needs check, then term coverage quotes from a partner, so your family is protected without overpaying.'},
+    {i:'plan', h:'Getting a financial plan', p:'A match with a vetted independent advisor and a free financial plan, whether or not you keep working with the advisor.'},
+    {i:'doc', h:'Putting a will in place', p:'Most adults don\'t have an estate plan. Get a simple path to a will and the documents your family will need.'}
   ];
   document.getElementById('cards').innerHTML = cards.map(c =>
     `<article class="card"><div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true">${ico[c.i]}</svg></div><div><h3>${c.h}</h3><p>${c.p}</p></div></article>`).join('');
 
   const steps = [
-    {h:'Agree to make it available', p:'A short agreement with no fees and no employer contribution.'},
-    {h:'Let employees know', p:'We give you ready-to-send announcement copy for email, intranet and open enrollment.'},
-    {h:'Get the results', p:'Employees sign up on their own. You receive quarterly aggregate reporting on participation and decisions made.'}
+    {h:'Join for free', p:'Sign up in a couple of minutes and your Financial Growth Account is set up for you.'},
+    {h:'Make a decision', p:'Pick a decision, like checking your car insurance, and get it done in about two minutes.'},
+    {h:'Watch it grow', p:'Rewards land in your Financial Growth Account and are invested automatically.'}
   ];
   document.getElementById('steps').innerHTML = steps.map((s,n) =>
     `<div class="step"><div class="num">${n+1}</div><div><h3>${s.h}</h3><p>${s.p}</p></div></div>`).join('');
